@@ -7,10 +7,10 @@
 
 | Language | Experience | Level |
 | :--- | :--- | :--- |
-| **C++** | 3 Years | Advanced / Systems |
-| **Python** | 3 Years | Advanced / Backend |
-| **Java** | 2 Years | Intermediate / Systems |
-| **Luau / Lua** | 2 Years | Intermediate |
+| **C++** | 5 Years | Advanced |
+| **Python** | 4 Years | Advanced |
+| **Java** | 2 Years | Intermediate |
+| **Luau / Lua** | 5 Years | Advanced |
 | **JS / CSS** | 1 Year | Basic |
 
 ---
